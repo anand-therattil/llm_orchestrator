@@ -1,0 +1,11 @@
+# LLM FSM Requirements
+
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.35.0
+
+# Optional: for faster tokenization
+tokenizers>=0.15.0
+
+# Optional: for GPU acceleration (uncomment if using CUDA)
+# accelerate>=0.25.0
